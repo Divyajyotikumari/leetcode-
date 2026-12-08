@@ -11,4 +11,16 @@ solution of LeetCode
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/Divyajyotikumari/leetcode-/tree/master/0155-min-stack) |
+## Hash Table
+|  |
+| ------- |
+| [0160-intersection-of-two-linked-lists](https://github.com/Divyajyotikumari/leetcode-/tree/master/0160-intersection-of-two-linked-lists) |
+## Linked List
+|  |
+| ------- |
+| [0160-intersection-of-two-linked-lists](https://github.com/Divyajyotikumari/leetcode-/tree/master/0160-intersection-of-two-linked-lists) |
+## Two Pointers
+|  |
+| ------- |
+| [0160-intersection-of-two-linked-lists](https://github.com/Divyajyotikumari/leetcode-/tree/master/0160-intersection-of-two-linked-lists) |
 <!---LeetCode Topics End-->
