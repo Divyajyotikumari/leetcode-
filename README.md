@@ -26,6 +26,7 @@ solution of LeetCode
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Divyajyotikumari/leetcode-/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Divyajyotikumari/leetcode-/tree/master/0160-intersection-of-two-linked-lists) |
+| [0283-move-zeroes](https://github.com/Divyajyotikumari/leetcode-/tree/master/0283-move-zeroes) |
 | [1768-merge-strings-alternately](https://github.com/Divyajyotikumari/leetcode-/tree/master/1768-merge-strings-alternately) |
 ## String
 |  |
@@ -63,4 +64,8 @@ solution of LeetCode
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Divyajyotikumari/leetcode-/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Array
+|  |
+| ------- |
+| [0283-move-zeroes](https://github.com/Divyajyotikumari/leetcode-/tree/master/0283-move-zeroes) |
 <!---LeetCode Topics End-->
