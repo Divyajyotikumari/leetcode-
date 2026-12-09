@@ -15,6 +15,7 @@ solution of LeetCode
 |  |
 | ------- |
 | [0160-intersection-of-two-linked-lists](https://github.com/Divyajyotikumari/leetcode-/tree/master/0160-intersection-of-two-linked-lists) |
+| [0389-find-the-difference](https://github.com/Divyajyotikumari/leetcode-/tree/master/0389-find-the-difference) |
 ## Linked List
 |  |
 | ------- |
@@ -27,5 +28,14 @@ solution of LeetCode
 ## String
 |  |
 | ------- |
+| [0389-find-the-difference](https://github.com/Divyajyotikumari/leetcode-/tree/master/0389-find-the-difference) |
 | [1768-merge-strings-alternately](https://github.com/Divyajyotikumari/leetcode-/tree/master/1768-merge-strings-alternately) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0389-find-the-difference](https://github.com/Divyajyotikumari/leetcode-/tree/master/0389-find-the-difference) |
+## Sorting
+|  |
+| ------- |
+| [0389-find-the-difference](https://github.com/Divyajyotikumari/leetcode-/tree/master/0389-find-the-difference) |
 <!---LeetCode Topics End-->
