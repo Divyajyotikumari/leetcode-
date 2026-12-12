@@ -23,6 +23,7 @@ solution of LeetCode
 ## Linked List
 |  |
 | ------- |
+| [0021-merge-two-sorted-lists](https://github.com/Divyajyotikumari/leetcode-/tree/master/0021-merge-two-sorted-lists) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Divyajyotikumari/leetcode-/tree/master/0160-intersection-of-two-linked-lists) |
 ## Two Pointers
 |  |
@@ -137,4 +138,8 @@ solution of LeetCode
 |  |
 | ------- |
 | [1232-check-if-it-is-a-straight-line](https://github.com/Divyajyotikumari/leetcode-/tree/master/1232-check-if-it-is-a-straight-line) |
+## Recursion
+|  |
+| ------- |
+| [0021-merge-two-sorted-lists](https://github.com/Divyajyotikumari/leetcode-/tree/master/0021-merge-two-sorted-lists) |
 <!---LeetCode Topics End-->
