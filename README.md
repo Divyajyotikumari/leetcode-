@@ -85,6 +85,7 @@ solution of LeetCode
 ## Array
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/Divyajyotikumari/leetcode-/tree/master/0054-spiral-matrix) |
 | [0066-plus-one](https://github.com/Divyajyotikumari/leetcode-/tree/master/0066-plus-one) |
 | [0283-move-zeroes](https://github.com/Divyajyotikumari/leetcode-/tree/master/0283-move-zeroes) |
 | [0682-baseball-game](https://github.com/Divyajyotikumari/leetcode-/tree/master/0682-baseball-game) |
@@ -116,6 +117,7 @@ solution of LeetCode
 |  |
 | ------- |
 | [0043-multiply-strings](https://github.com/Divyajyotikumari/leetcode-/tree/master/0043-multiply-strings) |
+| [0054-spiral-matrix](https://github.com/Divyajyotikumari/leetcode-/tree/master/0054-spiral-matrix) |
 | [0067-add-binary](https://github.com/Divyajyotikumari/leetcode-/tree/master/0067-add-binary) |
 | [0657-robot-return-to-origin](https://github.com/Divyajyotikumari/leetcode-/tree/master/0657-robot-return-to-origin) |
 | [0682-baseball-game](https://github.com/Divyajyotikumari/leetcode-/tree/master/0682-baseball-game) |
@@ -124,6 +126,7 @@ solution of LeetCode
 ## Matrix
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/Divyajyotikumari/leetcode-/tree/master/0054-spiral-matrix) |
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/Divyajyotikumari/leetcode-/tree/master/1275-find-winner-on-a-tic-tac-toe-game) |
 | [1572-matrix-diagonal-sum](https://github.com/Divyajyotikumari/leetcode-/tree/master/1572-matrix-diagonal-sum) |
 | [1672-richest-customer-wealth](https://github.com/Divyajyotikumari/leetcode-/tree/master/1672-richest-customer-wealth) |
