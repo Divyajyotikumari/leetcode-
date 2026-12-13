@@ -97,6 +97,7 @@ solution of LeetCode
 | [0976-largest-perimeter-triangle](https://github.com/Divyajyotikumari/leetcode-/tree/master/0976-largest-perimeter-triangle) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/Divyajyotikumari/leetcode-/tree/master/1232-check-if-it-is-a-straight-line) |
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/Divyajyotikumari/leetcode-/tree/master/1275-find-winner-on-a-tic-tac-toe-game) |
+| [1431-kids-with-the-greatest-number-of-candies](https://github.com/Divyajyotikumari/leetcode-/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/Divyajyotikumari/leetcode-/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/Divyajyotikumari/leetcode-/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
 | [1572-matrix-diagonal-sum](https://github.com/Divyajyotikumari/leetcode-/tree/master/1572-matrix-diagonal-sum) |
