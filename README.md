@@ -94,6 +94,7 @@ solution of LeetCode
 | [0054-spiral-matrix](https://github.com/Divyajyotikumari/leetcode-/tree/master/0054-spiral-matrix) |
 | [0066-plus-one](https://github.com/Divyajyotikumari/leetcode-/tree/master/0066-plus-one) |
 | [0073-set-matrix-zeroes](https://github.com/Divyajyotikumari/leetcode-/tree/master/0073-set-matrix-zeroes) |
+| [0238-product-of-array-except-self](https://github.com/Divyajyotikumari/leetcode-/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/Divyajyotikumari/leetcode-/tree/master/0283-move-zeroes) |
 | [0605-can-place-flowers](https://github.com/Divyajyotikumari/leetcode-/tree/master/0605-can-place-flowers) |
 | [0682-baseball-game](https://github.com/Divyajyotikumari/leetcode-/tree/master/0682-baseball-game) |
@@ -173,4 +174,8 @@ solution of LeetCode
 |  |
 | ------- |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Divyajyotikumari/leetcode-/tree/master/1071-greatest-common-divisor-of-strings) |
+## Prefix Sum
+|  |
+| ------- |
+| [0238-product-of-array-except-self](https://github.com/Divyajyotikumari/leetcode-/tree/master/0238-product-of-array-except-self) |
 <!---LeetCode Topics End-->
