@@ -96,6 +96,7 @@ solution of LeetCode
 | [0073-set-matrix-zeroes](https://github.com/Divyajyotikumari/leetcode-/tree/master/0073-set-matrix-zeroes) |
 | [0238-product-of-array-except-self](https://github.com/Divyajyotikumari/leetcode-/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/Divyajyotikumari/leetcode-/tree/master/0283-move-zeroes) |
+| [0334-increasing-triplet-subsequence](https://github.com/Divyajyotikumari/leetcode-/tree/master/0334-increasing-triplet-subsequence) |
 | [0605-can-place-flowers](https://github.com/Divyajyotikumari/leetcode-/tree/master/0605-can-place-flowers) |
 | [0682-baseball-game](https://github.com/Divyajyotikumari/leetcode-/tree/master/0682-baseball-game) |
 | [0860-lemonade-change](https://github.com/Divyajyotikumari/leetcode-/tree/master/0860-lemonade-change) |
@@ -145,6 +146,7 @@ solution of LeetCode
 ## Greedy
 |  |
 | ------- |
+| [0334-increasing-triplet-subsequence](https://github.com/Divyajyotikumari/leetcode-/tree/master/0334-increasing-triplet-subsequence) |
 | [0605-can-place-flowers](https://github.com/Divyajyotikumari/leetcode-/tree/master/0605-can-place-flowers) |
 | [0860-lemonade-change](https://github.com/Divyajyotikumari/leetcode-/tree/master/0860-lemonade-change) |
 | [0976-largest-perimeter-triangle](https://github.com/Divyajyotikumari/leetcode-/tree/master/0976-largest-perimeter-triangle) |
@@ -178,4 +180,8 @@ solution of LeetCode
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/Divyajyotikumari/leetcode-/tree/master/0238-product-of-array-except-self) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0334-increasing-triplet-subsequence](https://github.com/Divyajyotikumari/leetcode-/tree/master/0334-increasing-triplet-subsequence) |
 <!---LeetCode Topics End-->
