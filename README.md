@@ -91,6 +91,7 @@ solution of LeetCode
 | [0066-plus-one](https://github.com/Divyajyotikumari/leetcode-/tree/master/0066-plus-one) |
 | [0073-set-matrix-zeroes](https://github.com/Divyajyotikumari/leetcode-/tree/master/0073-set-matrix-zeroes) |
 | [0283-move-zeroes](https://github.com/Divyajyotikumari/leetcode-/tree/master/0283-move-zeroes) |
+| [0605-can-place-flowers](https://github.com/Divyajyotikumari/leetcode-/tree/master/0605-can-place-flowers) |
 | [0682-baseball-game](https://github.com/Divyajyotikumari/leetcode-/tree/master/0682-baseball-game) |
 | [0860-lemonade-change](https://github.com/Divyajyotikumari/leetcode-/tree/master/0860-lemonade-change) |
 | [0896-monotonic-array](https://github.com/Divyajyotikumari/leetcode-/tree/master/0896-monotonic-array) |
@@ -139,6 +140,7 @@ solution of LeetCode
 ## Greedy
 |  |
 | ------- |
+| [0605-can-place-flowers](https://github.com/Divyajyotikumari/leetcode-/tree/master/0605-can-place-flowers) |
 | [0860-lemonade-change](https://github.com/Divyajyotikumari/leetcode-/tree/master/0860-lemonade-change) |
 | [0976-largest-perimeter-triangle](https://github.com/Divyajyotikumari/leetcode-/tree/master/0976-largest-perimeter-triangle) |
 ## Quicksort
