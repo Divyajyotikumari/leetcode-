@@ -50,6 +50,7 @@ solution of LeetCode
 | [0657-robot-return-to-origin](https://github.com/Divyajyotikumari/leetcode-/tree/master/0657-robot-return-to-origin) |
 | [0709-to-lower-case](https://github.com/Divyajyotikumari/leetcode-/tree/master/0709-to-lower-case) |
 | [1041-robot-bounded-in-circle](https://github.com/Divyajyotikumari/leetcode-/tree/master/1041-robot-bounded-in-circle) |
+| [1071-greatest-common-divisor-of-strings](https://github.com/Divyajyotikumari/leetcode-/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1768-merge-strings-alternately](https://github.com/Divyajyotikumari/leetcode-/tree/master/1768-merge-strings-alternately) |
 ## Bit Manipulation
 |  |
@@ -112,6 +113,7 @@ solution of LeetCode
 | [0445-add-two-numbers-ii](https://github.com/Divyajyotikumari/leetcode-/tree/master/0445-add-two-numbers-ii) |
 | [0976-largest-perimeter-triangle](https://github.com/Divyajyotikumari/leetcode-/tree/master/0976-largest-perimeter-triangle) |
 | [1041-robot-bounded-in-circle](https://github.com/Divyajyotikumari/leetcode-/tree/master/1041-robot-bounded-in-circle) |
+| [1071-greatest-common-divisor-of-strings](https://github.com/Divyajyotikumari/leetcode-/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/Divyajyotikumari/leetcode-/tree/master/1232-check-if-it-is-a-straight-line) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/Divyajyotikumari/leetcode-/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/Divyajyotikumari/leetcode-/tree/master/1822-sign-of-the-product-of-an-array) |
@@ -156,4 +158,12 @@ solution of LeetCode
 | [0002-add-two-numbers](https://github.com/Divyajyotikumari/leetcode-/tree/master/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/Divyajyotikumari/leetcode-/tree/master/0021-merge-two-sorted-lists) |
 | [0206-reverse-linked-list](https://github.com/Divyajyotikumari/leetcode-/tree/master/0206-reverse-linked-list) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1071-greatest-common-divisor-of-strings](https://github.com/Divyajyotikumari/leetcode-/tree/master/1071-greatest-common-divisor-of-strings) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1071-greatest-common-divisor-of-strings](https://github.com/Divyajyotikumari/leetcode-/tree/master/1071-greatest-common-divisor-of-strings) |
 <!---LeetCode Topics End-->
