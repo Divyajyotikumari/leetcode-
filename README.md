@@ -38,6 +38,7 @@ solution of LeetCode
 | [0160-intersection-of-two-linked-lists](https://github.com/Divyajyotikumari/leetcode-/tree/master/0160-intersection-of-two-linked-lists) |
 | [0283-move-zeroes](https://github.com/Divyajyotikumari/leetcode-/tree/master/0283-move-zeroes) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Divyajyotikumari/leetcode-/tree/master/0345-reverse-vowels-of-a-string) |
+| [0392-is-subsequence](https://github.com/Divyajyotikumari/leetcode-/tree/master/0392-is-subsequence) |
 | [1768-merge-strings-alternately](https://github.com/Divyajyotikumari/leetcode-/tree/master/1768-merge-strings-alternately) |
 ## String
 |  |
@@ -50,6 +51,7 @@ solution of LeetCode
 | [0242-valid-anagram](https://github.com/Divyajyotikumari/leetcode-/tree/master/0242-valid-anagram) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Divyajyotikumari/leetcode-/tree/master/0345-reverse-vowels-of-a-string) |
 | [0389-find-the-difference](https://github.com/Divyajyotikumari/leetcode-/tree/master/0389-find-the-difference) |
+| [0392-is-subsequence](https://github.com/Divyajyotikumari/leetcode-/tree/master/0392-is-subsequence) |
 | [0459-repeated-substring-pattern](https://github.com/Divyajyotikumari/leetcode-/tree/master/0459-repeated-substring-pattern) |
 | [0657-robot-return-to-origin](https://github.com/Divyajyotikumari/leetcode-/tree/master/0657-robot-return-to-origin) |
 | [0709-to-lower-case](https://github.com/Divyajyotikumari/leetcode-/tree/master/0709-to-lower-case) |
@@ -184,4 +186,8 @@ solution of LeetCode
 |  |
 | ------- |
 | [0334-increasing-triplet-subsequence](https://github.com/Divyajyotikumari/leetcode-/tree/master/0334-increasing-triplet-subsequence) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0392-is-subsequence](https://github.com/Divyajyotikumari/leetcode-/tree/master/0392-is-subsequence) |
 <!---LeetCode Topics End-->
