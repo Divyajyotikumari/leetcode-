@@ -111,6 +111,7 @@ solution of LeetCode
 | [0860-lemonade-change](https://github.com/Divyajyotikumari/leetcode-/tree/master/0860-lemonade-change) |
 | [0896-monotonic-array](https://github.com/Divyajyotikumari/leetcode-/tree/master/0896-monotonic-array) |
 | [0976-largest-perimeter-triangle](https://github.com/Divyajyotikumari/leetcode-/tree/master/0976-largest-perimeter-triangle) |
+| [1004-max-consecutive-ones-iii](https://github.com/Divyajyotikumari/leetcode-/tree/master/1004-max-consecutive-ones-iii) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/Divyajyotikumari/leetcode-/tree/master/1232-check-if-it-is-a-straight-line) |
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/Divyajyotikumari/leetcode-/tree/master/1275-find-winner-on-a-tic-tac-toe-game) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/Divyajyotikumari/leetcode-/tree/master/1431-kids-with-the-greatest-number-of-candies) |
@@ -191,6 +192,7 @@ solution of LeetCode
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/Divyajyotikumari/leetcode-/tree/master/0238-product-of-array-except-self) |
+| [1004-max-consecutive-ones-iii](https://github.com/Divyajyotikumari/leetcode-/tree/master/1004-max-consecutive-ones-iii) |
 ## Longest Increasing Subsequence
 |  |
 | ------- |
@@ -203,5 +205,10 @@ solution of LeetCode
 |  |
 | ------- |
 | [0643-maximum-average-subarray-i](https://github.com/Divyajyotikumari/leetcode-/tree/master/0643-maximum-average-subarray-i) |
+| [1004-max-consecutive-ones-iii](https://github.com/Divyajyotikumari/leetcode-/tree/master/1004-max-consecutive-ones-iii) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Divyajyotikumari/leetcode-/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
+## Binary Search
+|  |
+| ------- |
+| [1004-max-consecutive-ones-iii](https://github.com/Divyajyotikumari/leetcode-/tree/master/1004-max-consecutive-ones-iii) |
 <!---LeetCode Topics End-->
