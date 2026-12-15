@@ -33,6 +33,7 @@ solution of LeetCode
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/Divyajyotikumari/leetcode-/tree/master/0011-container-with-most-water) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Divyajyotikumari/leetcode-/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0151-reverse-words-in-a-string](https://github.com/Divyajyotikumari/leetcode-/tree/master/0151-reverse-words-in-a-string) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Divyajyotikumari/leetcode-/tree/master/0160-intersection-of-two-linked-lists) |
@@ -93,6 +94,7 @@ solution of LeetCode
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/Divyajyotikumari/leetcode-/tree/master/0011-container-with-most-water) |
 | [0054-spiral-matrix](https://github.com/Divyajyotikumari/leetcode-/tree/master/0054-spiral-matrix) |
 | [0066-plus-one](https://github.com/Divyajyotikumari/leetcode-/tree/master/0066-plus-one) |
 | [0073-set-matrix-zeroes](https://github.com/Divyajyotikumari/leetcode-/tree/master/0073-set-matrix-zeroes) |
@@ -148,6 +150,7 @@ solution of LeetCode
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/Divyajyotikumari/leetcode-/tree/master/0011-container-with-most-water) |
 | [0334-increasing-triplet-subsequence](https://github.com/Divyajyotikumari/leetcode-/tree/master/0334-increasing-triplet-subsequence) |
 | [0605-can-place-flowers](https://github.com/Divyajyotikumari/leetcode-/tree/master/0605-can-place-flowers) |
 | [0860-lemonade-change](https://github.com/Divyajyotikumari/leetcode-/tree/master/0860-lemonade-change) |
