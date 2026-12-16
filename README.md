@@ -121,6 +121,7 @@ solution of LeetCode
 | [1572-matrix-diagonal-sum](https://github.com/Divyajyotikumari/leetcode-/tree/master/1572-matrix-diagonal-sum) |
 | [1672-richest-customer-wealth](https://github.com/Divyajyotikumari/leetcode-/tree/master/1672-richest-customer-wealth) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/Divyajyotikumari/leetcode-/tree/master/1679-max-number-of-k-sum-pairs) |
+| [1732-find-the-highest-altitude](https://github.com/Divyajyotikumari/leetcode-/tree/master/1732-find-the-highest-altitude) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/Divyajyotikumari/leetcode-/tree/master/1822-sign-of-the-product-of-an-array) |
 ## Math
 |  |
@@ -194,6 +195,7 @@ solution of LeetCode
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/Divyajyotikumari/leetcode-/tree/master/0238-product-of-array-except-self) |
 | [1004-max-consecutive-ones-iii](https://github.com/Divyajyotikumari/leetcode-/tree/master/1004-max-consecutive-ones-iii) |
+| [1732-find-the-highest-altitude](https://github.com/Divyajyotikumari/leetcode-/tree/master/1732-find-the-highest-altitude) |
 ## Longest Increasing Subsequence
 |  |
 | ------- |
