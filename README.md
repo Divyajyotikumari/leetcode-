@@ -26,6 +26,7 @@ solution of LeetCode
 | [1657-determine-if-two-strings-are-close](https://github.com/Divyajyotikumari/leetcode-/tree/master/1657-determine-if-two-strings-are-close) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/Divyajyotikumari/leetcode-/tree/master/1679-max-number-of-k-sum-pairs) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/Divyajyotikumari/leetcode-/tree/master/2215-find-the-difference-of-two-arrays) |
+| [2352-equal-row-and-column-pairs](https://github.com/Divyajyotikumari/leetcode-/tree/master/2352-equal-row-and-column-pairs) |
 ## Linked List
 |  |
 | ------- |
@@ -131,6 +132,7 @@ solution of LeetCode
 | [1732-find-the-highest-altitude](https://github.com/Divyajyotikumari/leetcode-/tree/master/1732-find-the-highest-altitude) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/Divyajyotikumari/leetcode-/tree/master/1822-sign-of-the-product-of-an-array) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/Divyajyotikumari/leetcode-/tree/master/2215-find-the-difference-of-two-arrays) |
+| [2352-equal-row-and-column-pairs](https://github.com/Divyajyotikumari/leetcode-/tree/master/2352-equal-row-and-column-pairs) |
 ## Math
 |  |
 | ------- |
@@ -156,6 +158,7 @@ solution of LeetCode
 | [0682-baseball-game](https://github.com/Divyajyotikumari/leetcode-/tree/master/0682-baseball-game) |
 | [1041-robot-bounded-in-circle](https://github.com/Divyajyotikumari/leetcode-/tree/master/1041-robot-bounded-in-circle) |
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/Divyajyotikumari/leetcode-/tree/master/1275-find-winner-on-a-tic-tac-toe-game) |
+| [2352-equal-row-and-column-pairs](https://github.com/Divyajyotikumari/leetcode-/tree/master/2352-equal-row-and-column-pairs) |
 ## Matrix
 |  |
 | ------- |
@@ -164,6 +167,7 @@ solution of LeetCode
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/Divyajyotikumari/leetcode-/tree/master/1275-find-winner-on-a-tic-tac-toe-game) |
 | [1572-matrix-diagonal-sum](https://github.com/Divyajyotikumari/leetcode-/tree/master/1572-matrix-diagonal-sum) |
 | [1672-richest-customer-wealth](https://github.com/Divyajyotikumari/leetcode-/tree/master/1672-richest-customer-wealth) |
+| [2352-equal-row-and-column-pairs](https://github.com/Divyajyotikumari/leetcode-/tree/master/2352-equal-row-and-column-pairs) |
 ## Greedy
 |  |
 | ------- |
