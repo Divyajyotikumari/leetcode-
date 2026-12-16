@@ -9,6 +9,7 @@ solution of LeetCode
 | [0155-min-stack](https://github.com/Divyajyotikumari/leetcode-/tree/master/0155-min-stack) |
 | [0445-add-two-numbers-ii](https://github.com/Divyajyotikumari/leetcode-/tree/master/0445-add-two-numbers-ii) |
 | [0682-baseball-game](https://github.com/Divyajyotikumari/leetcode-/tree/master/0682-baseball-game) |
+| [2390-removing-stars-from-a-string](https://github.com/Divyajyotikumari/leetcode-/tree/master/2390-removing-stars-from-a-string) |
 ## Design
 |  |
 | ------- |
@@ -67,6 +68,7 @@ solution of LeetCode
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Divyajyotikumari/leetcode-/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1657-determine-if-two-strings-are-close](https://github.com/Divyajyotikumari/leetcode-/tree/master/1657-determine-if-two-strings-are-close) |
 | [1768-merge-strings-alternately](https://github.com/Divyajyotikumari/leetcode-/tree/master/1768-merge-strings-alternately) |
+| [2390-removing-stars-from-a-string](https://github.com/Divyajyotikumari/leetcode-/tree/master/2390-removing-stars-from-a-string) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -159,6 +161,7 @@ solution of LeetCode
 | [1041-robot-bounded-in-circle](https://github.com/Divyajyotikumari/leetcode-/tree/master/1041-robot-bounded-in-circle) |
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/Divyajyotikumari/leetcode-/tree/master/1275-find-winner-on-a-tic-tac-toe-game) |
 | [2352-equal-row-and-column-pairs](https://github.com/Divyajyotikumari/leetcode-/tree/master/2352-equal-row-and-column-pairs) |
+| [2390-removing-stars-from-a-string](https://github.com/Divyajyotikumari/leetcode-/tree/master/2390-removing-stars-from-a-string) |
 ## Matrix
 |  |
 | ------- |
