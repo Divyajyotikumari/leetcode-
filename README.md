@@ -23,6 +23,7 @@ solution of LeetCode
 | [0389-find-the-difference](https://github.com/Divyajyotikumari/leetcode-/tree/master/0389-find-the-difference) |
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/Divyajyotikumari/leetcode-/tree/master/1275-find-winner-on-a-tic-tac-toe-game) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/Divyajyotikumari/leetcode-/tree/master/1679-max-number-of-k-sum-pairs) |
+| [2215-find-the-difference-of-two-arrays](https://github.com/Divyajyotikumari/leetcode-/tree/master/2215-find-the-difference-of-two-arrays) |
 ## Linked List
 |  |
 | ------- |
@@ -124,6 +125,7 @@ solution of LeetCode
 | [1679-max-number-of-k-sum-pairs](https://github.com/Divyajyotikumari/leetcode-/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1732-find-the-highest-altitude](https://github.com/Divyajyotikumari/leetcode-/tree/master/1732-find-the-highest-altitude) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/Divyajyotikumari/leetcode-/tree/master/1822-sign-of-the-product-of-an-array) |
+| [2215-find-the-difference-of-two-arrays](https://github.com/Divyajyotikumari/leetcode-/tree/master/2215-find-the-difference-of-two-arrays) |
 ## Math
 |  |
 | ------- |
