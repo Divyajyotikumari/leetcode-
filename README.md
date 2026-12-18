@@ -65,6 +65,7 @@ solution of LeetCode
 | [0392-is-subsequence](https://github.com/Divyajyotikumari/leetcode-/tree/master/0392-is-subsequence) |
 | [0394-decode-string](https://github.com/Divyajyotikumari/leetcode-/tree/master/0394-decode-string) |
 | [0459-repeated-substring-pattern](https://github.com/Divyajyotikumari/leetcode-/tree/master/0459-repeated-substring-pattern) |
+| [0649-dota2-senate](https://github.com/Divyajyotikumari/leetcode-/tree/master/0649-dota2-senate) |
 | [0657-robot-return-to-origin](https://github.com/Divyajyotikumari/leetcode-/tree/master/0657-robot-return-to-origin) |
 | [0709-to-lower-case](https://github.com/Divyajyotikumari/leetcode-/tree/master/0709-to-lower-case) |
 | [1041-robot-bounded-in-circle](https://github.com/Divyajyotikumari/leetcode-/tree/master/1041-robot-bounded-in-circle) |
@@ -183,6 +184,7 @@ solution of LeetCode
 | [0011-container-with-most-water](https://github.com/Divyajyotikumari/leetcode-/tree/master/0011-container-with-most-water) |
 | [0334-increasing-triplet-subsequence](https://github.com/Divyajyotikumari/leetcode-/tree/master/0334-increasing-triplet-subsequence) |
 | [0605-can-place-flowers](https://github.com/Divyajyotikumari/leetcode-/tree/master/0605-can-place-flowers) |
+| [0649-dota2-senate](https://github.com/Divyajyotikumari/leetcode-/tree/master/0649-dota2-senate) |
 | [0860-lemonade-change](https://github.com/Divyajyotikumari/leetcode-/tree/master/0860-lemonade-change) |
 | [0976-largest-perimeter-triangle](https://github.com/Divyajyotikumari/leetcode-/tree/master/0976-largest-perimeter-triangle) |
 ## Quicksort
@@ -246,6 +248,7 @@ solution of LeetCode
 ## Queue
 |  |
 | ------- |
+| [0649-dota2-senate](https://github.com/Divyajyotikumari/leetcode-/tree/master/0649-dota2-senate) |
 | [0933-number-of-recent-calls](https://github.com/Divyajyotikumari/leetcode-/tree/master/0933-number-of-recent-calls) |
 ## Data Stream
 |  |
