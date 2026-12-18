@@ -16,6 +16,7 @@ solution of LeetCode
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/Divyajyotikumari/leetcode-/tree/master/0155-min-stack) |
+| [0933-number-of-recent-calls](https://github.com/Divyajyotikumari/leetcode-/tree/master/0933-number-of-recent-calls) |
 ## Hash Table
 |  |
 | ------- |
@@ -242,4 +243,12 @@ solution of LeetCode
 |  |
 | ------- |
 | [1657-determine-if-two-strings-are-close](https://github.com/Divyajyotikumari/leetcode-/tree/master/1657-determine-if-two-strings-are-close) |
+## Queue
+|  |
+| ------- |
+| [0933-number-of-recent-calls](https://github.com/Divyajyotikumari/leetcode-/tree/master/0933-number-of-recent-calls) |
+## Data Stream
+|  |
+| ------- |
+| [0933-number-of-recent-calls](https://github.com/Divyajyotikumari/leetcode-/tree/master/0933-number-of-recent-calls) |
 <!---LeetCode Topics End-->
