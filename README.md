@@ -7,6 +7,7 @@ solution of LeetCode
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/Divyajyotikumari/leetcode-/tree/master/0155-min-stack) |
+| [0394-decode-string](https://github.com/Divyajyotikumari/leetcode-/tree/master/0394-decode-string) |
 | [0445-add-two-numbers-ii](https://github.com/Divyajyotikumari/leetcode-/tree/master/0445-add-two-numbers-ii) |
 | [0682-baseball-game](https://github.com/Divyajyotikumari/leetcode-/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/Divyajyotikumari/leetcode-/tree/master/0735-asteroid-collision) |
@@ -61,6 +62,7 @@ solution of LeetCode
 | [0345-reverse-vowels-of-a-string](https://github.com/Divyajyotikumari/leetcode-/tree/master/0345-reverse-vowels-of-a-string) |
 | [0389-find-the-difference](https://github.com/Divyajyotikumari/leetcode-/tree/master/0389-find-the-difference) |
 | [0392-is-subsequence](https://github.com/Divyajyotikumari/leetcode-/tree/master/0392-is-subsequence) |
+| [0394-decode-string](https://github.com/Divyajyotikumari/leetcode-/tree/master/0394-decode-string) |
 | [0459-repeated-substring-pattern](https://github.com/Divyajyotikumari/leetcode-/tree/master/0459-repeated-substring-pattern) |
 | [0657-robot-return-to-origin](https://github.com/Divyajyotikumari/leetcode-/tree/master/0657-robot-return-to-origin) |
 | [0709-to-lower-case](https://github.com/Divyajyotikumari/leetcode-/tree/master/0709-to-lower-case) |
@@ -200,6 +202,7 @@ solution of LeetCode
 | [0002-add-two-numbers](https://github.com/Divyajyotikumari/leetcode-/tree/master/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/Divyajyotikumari/leetcode-/tree/master/0021-merge-two-sorted-lists) |
 | [0206-reverse-linked-list](https://github.com/Divyajyotikumari/leetcode-/tree/master/0206-reverse-linked-list) |
+| [0394-decode-string](https://github.com/Divyajyotikumari/leetcode-/tree/master/0394-decode-string) |
 ## Euclidean Algorithm
 |  |
 | ------- |
