@@ -11,6 +11,7 @@ solution of LeetCode
 | [0445-add-two-numbers-ii](https://github.com/Divyajyotikumari/leetcode-/tree/master/0445-add-two-numbers-ii) |
 | [0682-baseball-game](https://github.com/Divyajyotikumari/leetcode-/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/Divyajyotikumari/leetcode-/tree/master/0735-asteroid-collision) |
+| [2130-maximum-twin-sum-of-a-linked-list](https://github.com/Divyajyotikumari/leetcode-/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 | [2390-removing-stars-from-a-string](https://github.com/Divyajyotikumari/leetcode-/tree/master/2390-removing-stars-from-a-string) |
 ## Design
 |  |
@@ -40,6 +41,7 @@ solution of LeetCode
 | [0206-reverse-linked-list](https://github.com/Divyajyotikumari/leetcode-/tree/master/0206-reverse-linked-list) |
 | [0445-add-two-numbers-ii](https://github.com/Divyajyotikumari/leetcode-/tree/master/0445-add-two-numbers-ii) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Divyajyotikumari/leetcode-/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
+| [2130-maximum-twin-sum-of-a-linked-list](https://github.com/Divyajyotikumari/leetcode-/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Two Pointers
 |  |
 | ------- |
@@ -53,6 +55,7 @@ solution of LeetCode
 | [1679-max-number-of-k-sum-pairs](https://github.com/Divyajyotikumari/leetcode-/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1768-merge-strings-alternately](https://github.com/Divyajyotikumari/leetcode-/tree/master/1768-merge-strings-alternately) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Divyajyotikumari/leetcode-/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
+| [2130-maximum-twin-sum-of-a-linked-list](https://github.com/Divyajyotikumari/leetcode-/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## String
 |  |
 | ------- |
