@@ -146,6 +146,7 @@ solution of LeetCode
 | [1679-max-number-of-k-sum-pairs](https://github.com/Divyajyotikumari/leetcode-/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1732-find-the-highest-altitude](https://github.com/Divyajyotikumari/leetcode-/tree/master/1732-find-the-highest-altitude) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/Divyajyotikumari/leetcode-/tree/master/1822-sign-of-the-product-of-an-array) |
+| [1926-nearest-exit-from-entrance-in-maze](https://github.com/Divyajyotikumari/leetcode-/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/Divyajyotikumari/leetcode-/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2352-equal-row-and-column-pairs](https://github.com/Divyajyotikumari/leetcode-/tree/master/2352-equal-row-and-column-pairs) |
 ## Math
@@ -184,6 +185,7 @@ solution of LeetCode
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/Divyajyotikumari/leetcode-/tree/master/1275-find-winner-on-a-tic-tac-toe-game) |
 | [1572-matrix-diagonal-sum](https://github.com/Divyajyotikumari/leetcode-/tree/master/1572-matrix-diagonal-sum) |
 | [1672-richest-customer-wealth](https://github.com/Divyajyotikumari/leetcode-/tree/master/1672-richest-customer-wealth) |
+| [1926-nearest-exit-from-entrance-in-maze](https://github.com/Divyajyotikumari/leetcode-/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 | [2352-equal-row-and-column-pairs](https://github.com/Divyajyotikumari/leetcode-/tree/master/2352-equal-row-and-column-pairs) |
 ## Greedy
 |  |
@@ -301,6 +303,7 @@ solution of LeetCode
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/Divyajyotikumari/leetcode-/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Divyajyotikumari/leetcode-/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/Divyajyotikumari/leetcode-/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
+| [1926-nearest-exit-from-entrance-in-maze](https://github.com/Divyajyotikumari/leetcode-/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 ## Binary Tree
 |  |
 | ------- |
