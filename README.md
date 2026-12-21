@@ -139,6 +139,7 @@ solution of LeetCode
 | [0724-find-pivot-index](https://github.com/Divyajyotikumari/leetcode-/tree/master/0724-find-pivot-index) |
 | [0735-asteroid-collision](https://github.com/Divyajyotikumari/leetcode-/tree/master/0735-asteroid-collision) |
 | [0860-lemonade-change](https://github.com/Divyajyotikumari/leetcode-/tree/master/0860-lemonade-change) |
+| [0875-koko-eating-bananas](https://github.com/Divyajyotikumari/leetcode-/tree/master/0875-koko-eating-bananas) |
 | [0896-monotonic-array](https://github.com/Divyajyotikumari/leetcode-/tree/master/0896-monotonic-array) |
 | [0976-largest-perimeter-triangle](https://github.com/Divyajyotikumari/leetcode-/tree/master/0976-largest-perimeter-triangle) |
 | [0994-rotting-oranges](https://github.com/Divyajyotikumari/leetcode-/tree/master/0994-rotting-oranges) |
@@ -265,6 +266,7 @@ solution of LeetCode
 | ------- |
 | [0162-find-peak-element](https://github.com/Divyajyotikumari/leetcode-/tree/master/0162-find-peak-element) |
 | [0374-guess-number-higher-or-lower](https://github.com/Divyajyotikumari/leetcode-/tree/master/0374-guess-number-higher-or-lower) |
+| [0875-koko-eating-bananas](https://github.com/Divyajyotikumari/leetcode-/tree/master/0875-koko-eating-bananas) |
 | [1004-max-consecutive-ones-iii](https://github.com/Divyajyotikumari/leetcode-/tree/master/1004-max-consecutive-ones-iii) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/Divyajyotikumari/leetcode-/tree/master/2300-successful-pairs-of-spells-and-potions) |
 ## Counting
