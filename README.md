@@ -17,6 +17,7 @@ solution of LeetCode
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/Divyajyotikumari/leetcode-/tree/master/0155-min-stack) |
+| [0208-implement-trie-prefix-tree](https://github.com/Divyajyotikumari/leetcode-/tree/master/0208-implement-trie-prefix-tree) |
 | [0933-number-of-recent-calls](https://github.com/Divyajyotikumari/leetcode-/tree/master/0933-number-of-recent-calls) |
 | [2336-smallest-number-in-infinite-set](https://github.com/Divyajyotikumari/leetcode-/tree/master/2336-smallest-number-in-infinite-set) |
 ## Hash Table
@@ -26,6 +27,7 @@ solution of LeetCode
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Divyajyotikumari/leetcode-/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0073-set-matrix-zeroes](https://github.com/Divyajyotikumari/leetcode-/tree/master/0073-set-matrix-zeroes) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Divyajyotikumari/leetcode-/tree/master/0160-intersection-of-two-linked-lists) |
+| [0208-implement-trie-prefix-tree](https://github.com/Divyajyotikumari/leetcode-/tree/master/0208-implement-trie-prefix-tree) |
 | [0242-valid-anagram](https://github.com/Divyajyotikumari/leetcode-/tree/master/0242-valid-anagram) |
 | [0389-find-the-difference](https://github.com/Divyajyotikumari/leetcode-/tree/master/0389-find-the-difference) |
 | [1207-unique-number-of-occurrences](https://github.com/Divyajyotikumari/leetcode-/tree/master/1207-unique-number-of-occurrences) |
@@ -70,6 +72,7 @@ solution of LeetCode
 | [0067-add-binary](https://github.com/Divyajyotikumari/leetcode-/tree/master/0067-add-binary) |
 | [0072-edit-distance](https://github.com/Divyajyotikumari/leetcode-/tree/master/0072-edit-distance) |
 | [0151-reverse-words-in-a-string](https://github.com/Divyajyotikumari/leetcode-/tree/master/0151-reverse-words-in-a-string) |
+| [0208-implement-trie-prefix-tree](https://github.com/Divyajyotikumari/leetcode-/tree/master/0208-implement-trie-prefix-tree) |
 | [0242-valid-anagram](https://github.com/Divyajyotikumari/leetcode-/tree/master/0242-valid-anagram) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Divyajyotikumari/leetcode-/tree/master/0345-reverse-vowels-of-a-string) |
 | [0389-find-the-difference](https://github.com/Divyajyotikumari/leetcode-/tree/master/0389-find-the-difference) |
@@ -438,4 +441,8 @@ solution of LeetCode
 |  |
 | ------- |
 | [1143-longest-common-subsequence](https://github.com/Divyajyotikumari/leetcode-/tree/master/1143-longest-common-subsequence) |
+## Trie
+|  |
+| ------- |
+| [0208-implement-trie-prefix-tree](https://github.com/Divyajyotikumari/leetcode-/tree/master/0208-implement-trie-prefix-tree) |
 <!---LeetCode Topics End-->
