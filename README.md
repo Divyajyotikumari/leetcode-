@@ -176,6 +176,7 @@ solution of LeetCode
 | [0976-largest-perimeter-triangle](https://github.com/Divyajyotikumari/leetcode-/tree/master/0976-largest-perimeter-triangle) |
 | [1041-robot-bounded-in-circle](https://github.com/Divyajyotikumari/leetcode-/tree/master/1041-robot-bounded-in-circle) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Divyajyotikumari/leetcode-/tree/master/1071-greatest-common-divisor-of-strings) |
+| [1137-n-th-tribonacci-number](https://github.com/Divyajyotikumari/leetcode-/tree/master/1137-n-th-tribonacci-number) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/Divyajyotikumari/leetcode-/tree/master/1232-check-if-it-is-a-straight-line) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/Divyajyotikumari/leetcode-/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/Divyajyotikumari/leetcode-/tree/master/1822-sign-of-the-product-of-an-array) |
@@ -255,6 +256,7 @@ solution of LeetCode
 |  |
 | ------- |
 | [0392-is-subsequence](https://github.com/Divyajyotikumari/leetcode-/tree/master/0392-is-subsequence) |
+| [1137-n-th-tribonacci-number](https://github.com/Divyajyotikumari/leetcode-/tree/master/1137-n-th-tribonacci-number) |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/Divyajyotikumari/leetcode-/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Divyajyotikumari/leetcode-/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 ## Sliding Window
@@ -407,4 +409,8 @@ solution of LeetCode
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Divyajyotikumari/leetcode-/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0216-combination-sum-iii](https://github.com/Divyajyotikumari/leetcode-/tree/master/0216-combination-sum-iii) |
+## Memoization
+|  |
+| ------- |
+| [1137-n-th-tribonacci-number](https://github.com/Divyajyotikumari/leetcode-/tree/master/1137-n-th-tribonacci-number) |
 <!---LeetCode Topics End-->
