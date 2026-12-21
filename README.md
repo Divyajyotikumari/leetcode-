@@ -63,6 +63,7 @@ solution of LeetCode
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Divyajyotikumari/leetcode-/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/Divyajyotikumari/leetcode-/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/Divyajyotikumari/leetcode-/tree/master/2300-successful-pairs-of-spells-and-potions) |
+| [2462-total-cost-to-hire-k-workers](https://github.com/Divyajyotikumari/leetcode-/tree/master/2462-total-cost-to-hire-k-workers) |
 ## String
 |  |
 | ------- |
@@ -181,6 +182,7 @@ solution of LeetCode
 | [2215-find-the-difference-of-two-arrays](https://github.com/Divyajyotikumari/leetcode-/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/Divyajyotikumari/leetcode-/tree/master/2300-successful-pairs-of-spells-and-potions) |
 | [2352-equal-row-and-column-pairs](https://github.com/Divyajyotikumari/leetcode-/tree/master/2352-equal-row-and-column-pairs) |
+| [2462-total-cost-to-hire-k-workers](https://github.com/Divyajyotikumari/leetcode-/tree/master/2462-total-cost-to-hire-k-workers) |
 | [2542-maximum-subsequence-score](https://github.com/Divyajyotikumari/leetcode-/tree/master/2542-maximum-subsequence-score) |
 ## Math
 |  |
@@ -212,6 +214,7 @@ solution of LeetCode
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/Divyajyotikumari/leetcode-/tree/master/1275-find-winner-on-a-tic-tac-toe-game) |
 | [2352-equal-row-and-column-pairs](https://github.com/Divyajyotikumari/leetcode-/tree/master/2352-equal-row-and-column-pairs) |
 | [2390-removing-stars-from-a-string](https://github.com/Divyajyotikumari/leetcode-/tree/master/2390-removing-stars-from-a-string) |
+| [2462-total-cost-to-hire-k-workers](https://github.com/Divyajyotikumari/leetcode-/tree/master/2462-total-cost-to-hire-k-workers) |
 ## Matrix
 |  |
 | ------- |
@@ -421,6 +424,7 @@ solution of LeetCode
 | [0215-kth-largest-element-in-an-array](https://github.com/Divyajyotikumari/leetcode-/tree/master/0215-kth-largest-element-in-an-array) |
 | [1268-search-suggestions-system](https://github.com/Divyajyotikumari/leetcode-/tree/master/1268-search-suggestions-system) |
 | [2336-smallest-number-in-infinite-set](https://github.com/Divyajyotikumari/leetcode-/tree/master/2336-smallest-number-in-infinite-set) |
+| [2462-total-cost-to-hire-k-workers](https://github.com/Divyajyotikumari/leetcode-/tree/master/2462-total-cost-to-hire-k-workers) |
 | [2542-maximum-subsequence-score](https://github.com/Divyajyotikumari/leetcode-/tree/master/2542-maximum-subsequence-score) |
 ## Quickselect
 |  |
