@@ -98,6 +98,7 @@ solution of LeetCode
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/Divyajyotikumari/leetcode-/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
 | [1657-determine-if-two-strings-are-close](https://github.com/Divyajyotikumari/leetcode-/tree/master/1657-determine-if-two-strings-are-close) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/Divyajyotikumari/leetcode-/tree/master/1679-max-number-of-k-sum-pairs) |
+| [2542-maximum-subsequence-score](https://github.com/Divyajyotikumari/leetcode-/tree/master/2542-maximum-subsequence-score) |
 ## String Matching
 |  |
 | ------- |
@@ -154,6 +155,7 @@ solution of LeetCode
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/Divyajyotikumari/leetcode-/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/Divyajyotikumari/leetcode-/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2352-equal-row-and-column-pairs](https://github.com/Divyajyotikumari/leetcode-/tree/master/2352-equal-row-and-column-pairs) |
+| [2542-maximum-subsequence-score](https://github.com/Divyajyotikumari/leetcode-/tree/master/2542-maximum-subsequence-score) |
 ## Math
 |  |
 | ------- |
@@ -202,6 +204,7 @@ solution of LeetCode
 | [0649-dota2-senate](https://github.com/Divyajyotikumari/leetcode-/tree/master/0649-dota2-senate) |
 | [0860-lemonade-change](https://github.com/Divyajyotikumari/leetcode-/tree/master/0860-lemonade-change) |
 | [0976-largest-perimeter-triangle](https://github.com/Divyajyotikumari/leetcode-/tree/master/0976-largest-perimeter-triangle) |
+| [2542-maximum-subsequence-score](https://github.com/Divyajyotikumari/leetcode-/tree/master/2542-maximum-subsequence-score) |
 ## Quicksort
 |  |
 | ------- |
@@ -374,6 +377,7 @@ solution of LeetCode
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/Divyajyotikumari/leetcode-/tree/master/0215-kth-largest-element-in-an-array) |
 | [2336-smallest-number-in-infinite-set](https://github.com/Divyajyotikumari/leetcode-/tree/master/2336-smallest-number-in-infinite-set) |
+| [2542-maximum-subsequence-score](https://github.com/Divyajyotikumari/leetcode-/tree/master/2542-maximum-subsequence-score) |
 ## Quickselect
 |  |
 | ------- |
