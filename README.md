@@ -141,6 +141,7 @@ solution of LeetCode
 | [0682-baseball-game](https://github.com/Divyajyotikumari/leetcode-/tree/master/0682-baseball-game) |
 | [0724-find-pivot-index](https://github.com/Divyajyotikumari/leetcode-/tree/master/0724-find-pivot-index) |
 | [0735-asteroid-collision](https://github.com/Divyajyotikumari/leetcode-/tree/master/0735-asteroid-collision) |
+| [0746-min-cost-climbing-stairs](https://github.com/Divyajyotikumari/leetcode-/tree/master/0746-min-cost-climbing-stairs) |
 | [0860-lemonade-change](https://github.com/Divyajyotikumari/leetcode-/tree/master/0860-lemonade-change) |
 | [0875-koko-eating-bananas](https://github.com/Divyajyotikumari/leetcode-/tree/master/0875-koko-eating-bananas) |
 | [0896-monotonic-array](https://github.com/Divyajyotikumari/leetcode-/tree/master/0896-monotonic-array) |
@@ -256,6 +257,7 @@ solution of LeetCode
 |  |
 | ------- |
 | [0392-is-subsequence](https://github.com/Divyajyotikumari/leetcode-/tree/master/0392-is-subsequence) |
+| [0746-min-cost-climbing-stairs](https://github.com/Divyajyotikumari/leetcode-/tree/master/0746-min-cost-climbing-stairs) |
 | [1137-n-th-tribonacci-number](https://github.com/Divyajyotikumari/leetcode-/tree/master/1137-n-th-tribonacci-number) |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/Divyajyotikumari/leetcode-/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Divyajyotikumari/leetcode-/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
