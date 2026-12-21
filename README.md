@@ -11,6 +11,7 @@ solution of LeetCode
 | [0445-add-two-numbers-ii](https://github.com/Divyajyotikumari/leetcode-/tree/master/0445-add-two-numbers-ii) |
 | [0682-baseball-game](https://github.com/Divyajyotikumari/leetcode-/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/Divyajyotikumari/leetcode-/tree/master/0735-asteroid-collision) |
+| [0739-daily-temperatures](https://github.com/Divyajyotikumari/leetcode-/tree/master/0739-daily-temperatures) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/Divyajyotikumari/leetcode-/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 | [2390-removing-stars-from-a-string](https://github.com/Divyajyotikumari/leetcode-/tree/master/2390-removing-stars-from-a-string) |
 ## Design
@@ -155,6 +156,7 @@ solution of LeetCode
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/Divyajyotikumari/leetcode-/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0724-find-pivot-index](https://github.com/Divyajyotikumari/leetcode-/tree/master/0724-find-pivot-index) |
 | [0735-asteroid-collision](https://github.com/Divyajyotikumari/leetcode-/tree/master/0735-asteroid-collision) |
+| [0739-daily-temperatures](https://github.com/Divyajyotikumari/leetcode-/tree/master/0739-daily-temperatures) |
 | [0746-min-cost-climbing-stairs](https://github.com/Divyajyotikumari/leetcode-/tree/master/0746-min-cost-climbing-stairs) |
 | [0860-lemonade-change](https://github.com/Divyajyotikumari/leetcode-/tree/master/0860-lemonade-change) |
 | [0875-koko-eating-bananas](https://github.com/Divyajyotikumari/leetcode-/tree/master/0875-koko-eating-bananas) |
@@ -454,4 +456,8 @@ solution of LeetCode
 | ------- |
 | [0208-implement-trie-prefix-tree](https://github.com/Divyajyotikumari/leetcode-/tree/master/0208-implement-trie-prefix-tree) |
 | [1268-search-suggestions-system](https://github.com/Divyajyotikumari/leetcode-/tree/master/1268-search-suggestions-system) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0739-daily-temperatures](https://github.com/Divyajyotikumari/leetcode-/tree/master/0739-daily-temperatures) |
 <!---LeetCode Topics End-->
