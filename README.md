@@ -280,6 +280,7 @@ solution of LeetCode
 | [0199-binary-tree-right-side-view](https://github.com/Divyajyotikumari/leetcode-/tree/master/0199-binary-tree-right-side-view) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Divyajyotikumari/leetcode-/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0437-path-sum-iii](https://github.com/Divyajyotikumari/leetcode-/tree/master/0437-path-sum-iii) |
+| [0547-number-of-provinces](https://github.com/Divyajyotikumari/leetcode-/tree/master/0547-number-of-provinces) |
 | [0841-keys-and-rooms](https://github.com/Divyajyotikumari/leetcode-/tree/master/0841-keys-and-rooms) |
 | [0872-leaf-similar-trees](https://github.com/Divyajyotikumari/leetcode-/tree/master/0872-leaf-similar-trees) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/Divyajyotikumari/leetcode-/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
@@ -290,6 +291,7 @@ solution of LeetCode
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Divyajyotikumari/leetcode-/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/Divyajyotikumari/leetcode-/tree/master/0199-binary-tree-right-side-view) |
+| [0547-number-of-provinces](https://github.com/Divyajyotikumari/leetcode-/tree/master/0547-number-of-provinces) |
 | [0841-keys-and-rooms](https://github.com/Divyajyotikumari/leetcode-/tree/master/0841-keys-and-rooms) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/Divyajyotikumari/leetcode-/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Divyajyotikumari/leetcode-/tree/master/1448-count-good-nodes-in-binary-tree) |
@@ -326,5 +328,10 @@ solution of LeetCode
 ## Graph Theory
 |  |
 | ------- |
+| [0547-number-of-provinces](https://github.com/Divyajyotikumari/leetcode-/tree/master/0547-number-of-provinces) |
 | [0841-keys-and-rooms](https://github.com/Divyajyotikumari/leetcode-/tree/master/0841-keys-and-rooms) |
+## Union-Find
+|  |
+| ------- |
+| [0547-number-of-provinces](https://github.com/Divyajyotikumari/leetcode-/tree/master/0547-number-of-provinces) |
 <!---LeetCode Topics End-->
