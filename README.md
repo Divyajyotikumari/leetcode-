@@ -171,6 +171,7 @@ solution of LeetCode
 | [0002-add-two-numbers](https://github.com/Divyajyotikumari/leetcode-/tree/master/0002-add-two-numbers) |
 | [0013-roman-to-integer](https://github.com/Divyajyotikumari/leetcode-/tree/master/0013-roman-to-integer) |
 | [0043-multiply-strings](https://github.com/Divyajyotikumari/leetcode-/tree/master/0043-multiply-strings) |
+| [0062-unique-paths](https://github.com/Divyajyotikumari/leetcode-/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/Divyajyotikumari/leetcode-/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/Divyajyotikumari/leetcode-/tree/master/0067-add-binary) |
 | [0445-add-two-numbers-ii](https://github.com/Divyajyotikumari/leetcode-/tree/master/0445-add-two-numbers-ii) |
@@ -256,6 +257,7 @@ solution of LeetCode
 ## Dynamic Programming
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/Divyajyotikumari/leetcode-/tree/master/0062-unique-paths) |
 | [0392-is-subsequence](https://github.com/Divyajyotikumari/leetcode-/tree/master/0392-is-subsequence) |
 | [0746-min-cost-climbing-stairs](https://github.com/Divyajyotikumari/leetcode-/tree/master/0746-min-cost-climbing-stairs) |
 | [0790-domino-and-tromino-tiling](https://github.com/Divyajyotikumari/leetcode-/tree/master/0790-domino-and-tromino-tiling) |
@@ -416,4 +418,8 @@ solution of LeetCode
 |  |
 | ------- |
 | [1137-n-th-tribonacci-number](https://github.com/Divyajyotikumari/leetcode-/tree/master/1137-n-th-tribonacci-number) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/Divyajyotikumari/leetcode-/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
