@@ -91,6 +91,7 @@ solution of LeetCode
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/Divyajyotikumari/leetcode-/tree/master/0067-add-binary) |
+| [0136-single-number](https://github.com/Divyajyotikumari/leetcode-/tree/master/0136-single-number) |
 | [0338-counting-bits](https://github.com/Divyajyotikumari/leetcode-/tree/master/0338-counting-bits) |
 | [0389-find-the-difference](https://github.com/Divyajyotikumari/leetcode-/tree/master/0389-find-the-difference) |
 ## Sorting
@@ -132,6 +133,7 @@ solution of LeetCode
 | [0054-spiral-matrix](https://github.com/Divyajyotikumari/leetcode-/tree/master/0054-spiral-matrix) |
 | [0066-plus-one](https://github.com/Divyajyotikumari/leetcode-/tree/master/0066-plus-one) |
 | [0073-set-matrix-zeroes](https://github.com/Divyajyotikumari/leetcode-/tree/master/0073-set-matrix-zeroes) |
+| [0136-single-number](https://github.com/Divyajyotikumari/leetcode-/tree/master/0136-single-number) |
 | [0162-find-peak-element](https://github.com/Divyajyotikumari/leetcode-/tree/master/0162-find-peak-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Divyajyotikumari/leetcode-/tree/master/0215-kth-largest-element-in-an-array) |
 | [0216-combination-sum-iii](https://github.com/Divyajyotikumari/leetcode-/tree/master/0216-combination-sum-iii) |
