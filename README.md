@@ -466,4 +466,8 @@ solution of LeetCode
 |  |
 | ------- |
 | [0739-daily-temperatures](https://github.com/Divyajyotikumari/leetcode-/tree/master/0739-daily-temperatures) |
+## Database
+|  |
+| ------- |
+| [1757-recyclable-and-low-fat-products](https://github.com/Divyajyotikumari/leetcode-/tree/master/1757-recyclable-and-low-fat-products) |
 <!---LeetCode Topics End-->
