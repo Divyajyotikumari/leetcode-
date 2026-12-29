@@ -53,6 +53,7 @@ solution of LeetCode
 | ------- |
 | [0011-container-with-most-water](https://github.com/Divyajyotikumari/leetcode-/tree/master/0011-container-with-most-water) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Divyajyotikumari/leetcode-/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0088-merge-sorted-array](https://github.com/Divyajyotikumari/leetcode-/tree/master/0088-merge-sorted-array) |
 | [0151-reverse-words-in-a-string](https://github.com/Divyajyotikumari/leetcode-/tree/master/0151-reverse-words-in-a-string) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Divyajyotikumari/leetcode-/tree/master/0160-intersection-of-two-linked-lists) |
 | [0283-move-zeroes](https://github.com/Divyajyotikumari/leetcode-/tree/master/0283-move-zeroes) |
@@ -104,6 +105,7 @@ solution of LeetCode
 ## Sorting
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/Divyajyotikumari/leetcode-/tree/master/0088-merge-sorted-array) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Divyajyotikumari/leetcode-/tree/master/0215-kth-largest-element-in-an-array) |
 | [0242-valid-anagram](https://github.com/Divyajyotikumari/leetcode-/tree/master/0242-valid-anagram) |
 | [0389-find-the-difference](https://github.com/Divyajyotikumari/leetcode-/tree/master/0389-find-the-difference) |
@@ -142,6 +144,7 @@ solution of LeetCode
 | [0054-spiral-matrix](https://github.com/Divyajyotikumari/leetcode-/tree/master/0054-spiral-matrix) |
 | [0066-plus-one](https://github.com/Divyajyotikumari/leetcode-/tree/master/0066-plus-one) |
 | [0073-set-matrix-zeroes](https://github.com/Divyajyotikumari/leetcode-/tree/master/0073-set-matrix-zeroes) |
+| [0088-merge-sorted-array](https://github.com/Divyajyotikumari/leetcode-/tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/Divyajyotikumari/leetcode-/tree/master/0136-single-number) |
 | [0162-find-peak-element](https://github.com/Divyajyotikumari/leetcode-/tree/master/0162-find-peak-element) |
 | [0198-house-robber](https://github.com/Divyajyotikumari/leetcode-/tree/master/0198-house-robber) |
