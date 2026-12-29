@@ -28,6 +28,7 @@ solution of LeetCode
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Divyajyotikumari/leetcode-/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0073-set-matrix-zeroes](https://github.com/Divyajyotikumari/leetcode-/tree/master/0073-set-matrix-zeroes) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Divyajyotikumari/leetcode-/tree/master/0160-intersection-of-two-linked-lists) |
+| [0169-majority-element](https://github.com/Divyajyotikumari/leetcode-/tree/master/0169-majority-element) |
 | [0208-implement-trie-prefix-tree](https://github.com/Divyajyotikumari/leetcode-/tree/master/0208-implement-trie-prefix-tree) |
 | [0242-valid-anagram](https://github.com/Divyajyotikumari/leetcode-/tree/master/0242-valid-anagram) |
 | [0389-find-the-difference](https://github.com/Divyajyotikumari/leetcode-/tree/master/0389-find-the-difference) |
@@ -109,6 +110,7 @@ solution of LeetCode
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/Divyajyotikumari/leetcode-/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/Divyajyotikumari/leetcode-/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Divyajyotikumari/leetcode-/tree/master/0215-kth-largest-element-in-an-array) |
 | [0242-valid-anagram](https://github.com/Divyajyotikumari/leetcode-/tree/master/0242-valid-anagram) |
 | [0389-find-the-difference](https://github.com/Divyajyotikumari/leetcode-/tree/master/0389-find-the-difference) |
@@ -153,6 +155,7 @@ solution of LeetCode
 | [0088-merge-sorted-array](https://github.com/Divyajyotikumari/leetcode-/tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/Divyajyotikumari/leetcode-/tree/master/0136-single-number) |
 | [0162-find-peak-element](https://github.com/Divyajyotikumari/leetcode-/tree/master/0162-find-peak-element) |
+| [0169-majority-element](https://github.com/Divyajyotikumari/leetcode-/tree/master/0169-majority-element) |
 | [0198-house-robber](https://github.com/Divyajyotikumari/leetcode-/tree/master/0198-house-robber) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Divyajyotikumari/leetcode-/tree/master/0215-kth-largest-element-in-an-array) |
 | [0216-combination-sum-iii](https://github.com/Divyajyotikumari/leetcode-/tree/master/0216-combination-sum-iii) |
@@ -320,6 +323,7 @@ solution of LeetCode
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Divyajyotikumari/leetcode-/tree/master/0169-majority-element) |
 | [1657-determine-if-two-strings-are-close](https://github.com/Divyajyotikumari/leetcode-/tree/master/1657-determine-if-two-strings-are-close) |
 ## Queue
 |  |
@@ -428,6 +432,7 @@ solution of LeetCode
 ## Divide and Conquer
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Divyajyotikumari/leetcode-/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Divyajyotikumari/leetcode-/tree/master/0215-kth-largest-element-in-an-array) |
 ## Heap (Priority Queue)
 |  |
@@ -523,4 +528,8 @@ solution of LeetCode
 | [1934-confirmation-rate](https://github.com/Divyajyotikumari/leetcode-/tree/master/1934-confirmation-rate) |
 | [1978-employees-whose-manager-left-the-company](https://github.com/Divyajyotikumari/leetcode-/tree/master/1978-employees-whose-manager-left-the-company) |
 | [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/Divyajyotikumari/leetcode-/tree/master/2356-number-of-unique-subjects-taught-by-each-teacher) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Divyajyotikumari/leetcode-/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
