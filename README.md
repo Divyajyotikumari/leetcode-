@@ -114,6 +114,7 @@ solution of LeetCode
 | [0169-majority-element](https://github.com/Divyajyotikumari/leetcode-/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Divyajyotikumari/leetcode-/tree/master/0215-kth-largest-element-in-an-array) |
 | [0242-valid-anagram](https://github.com/Divyajyotikumari/leetcode-/tree/master/0242-valid-anagram) |
+| [0274-h-index](https://github.com/Divyajyotikumari/leetcode-/tree/master/0274-h-index) |
 | [0389-find-the-difference](https://github.com/Divyajyotikumari/leetcode-/tree/master/0389-find-the-difference) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Divyajyotikumari/leetcode-/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0976-largest-perimeter-triangle](https://github.com/Divyajyotikumari/leetcode-/tree/master/0976-largest-perimeter-triangle) |
@@ -166,6 +167,7 @@ solution of LeetCode
 | [0215-kth-largest-element-in-an-array](https://github.com/Divyajyotikumari/leetcode-/tree/master/0215-kth-largest-element-in-an-array) |
 | [0216-combination-sum-iii](https://github.com/Divyajyotikumari/leetcode-/tree/master/0216-combination-sum-iii) |
 | [0238-product-of-array-except-self](https://github.com/Divyajyotikumari/leetcode-/tree/master/0238-product-of-array-except-self) |
+| [0274-h-index](https://github.com/Divyajyotikumari/leetcode-/tree/master/0274-h-index) |
 | [0283-move-zeroes](https://github.com/Divyajyotikumari/leetcode-/tree/master/0283-move-zeroes) |
 | [0334-increasing-triplet-subsequence](https://github.com/Divyajyotikumari/leetcode-/tree/master/0334-increasing-triplet-subsequence) |
 | [0399-evaluate-division](https://github.com/Divyajyotikumari/leetcode-/tree/master/0399-evaluate-division) |
@@ -546,4 +548,8 @@ solution of LeetCode
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Divyajyotikumari/leetcode-/tree/master/0169-majority-element) |
+## Counting Sort
+|  |
+| ------- |
+| [0274-h-index](https://github.com/Divyajyotikumari/leetcode-/tree/master/0274-h-index) |
 <!---LeetCode Topics End-->
