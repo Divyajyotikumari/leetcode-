@@ -66,6 +66,7 @@ solution of LeetCode
 | [0125-valid-palindrome](https://github.com/Divyajyotikumari/leetcode-/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/Divyajyotikumari/leetcode-/tree/master/0151-reverse-words-in-a-string) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Divyajyotikumari/leetcode-/tree/master/0160-intersection-of-two-linked-lists) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/Divyajyotikumari/leetcode-/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/Divyajyotikumari/leetcode-/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/Divyajyotikumari/leetcode-/tree/master/0283-move-zeroes) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Divyajyotikumari/leetcode-/tree/master/0345-reverse-vowels-of-a-string) |
@@ -178,6 +179,7 @@ solution of LeetCode
 | [0135-candy](https://github.com/Divyajyotikumari/leetcode-/tree/master/0135-candy) |
 | [0136-single-number](https://github.com/Divyajyotikumari/leetcode-/tree/master/0136-single-number) |
 | [0162-find-peak-element](https://github.com/Divyajyotikumari/leetcode-/tree/master/0162-find-peak-element) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/Divyajyotikumari/leetcode-/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/Divyajyotikumari/leetcode-/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Divyajyotikumari/leetcode-/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/Divyajyotikumari/leetcode-/tree/master/0198-house-robber) |
@@ -355,6 +357,7 @@ solution of LeetCode
 |  |
 | ------- |
 | [0162-find-peak-element](https://github.com/Divyajyotikumari/leetcode-/tree/master/0162-find-peak-element) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/Divyajyotikumari/leetcode-/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0374-guess-number-higher-or-lower](https://github.com/Divyajyotikumari/leetcode-/tree/master/0374-guess-number-higher-or-lower) |
 | [0875-koko-eating-bananas](https://github.com/Divyajyotikumari/leetcode-/tree/master/0875-koko-eating-bananas) |
 | [1004-max-consecutive-ones-iii](https://github.com/Divyajyotikumari/leetcode-/tree/master/1004-max-consecutive-ones-iii) |
