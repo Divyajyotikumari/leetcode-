@@ -26,6 +26,7 @@ solution of LeetCode
 ## Hash Table
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/Divyajyotikumari/leetcode-/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/Divyajyotikumari/leetcode-/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Divyajyotikumari/leetcode-/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0073-set-matrix-zeroes](https://github.com/Divyajyotikumari/leetcode-/tree/master/0073-set-matrix-zeroes) |
@@ -77,6 +78,7 @@ solution of LeetCode
 ## String
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/Divyajyotikumari/leetcode-/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/Divyajyotikumari/leetcode-/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Divyajyotikumari/leetcode-/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Divyajyotikumari/leetcode-/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
@@ -217,6 +219,7 @@ solution of LeetCode
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Divyajyotikumari/leetcode-/tree/master/0002-add-two-numbers) |
+| [0012-integer-to-roman](https://github.com/Divyajyotikumari/leetcode-/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/Divyajyotikumari/leetcode-/tree/master/0013-roman-to-integer) |
 | [0043-multiply-strings](https://github.com/Divyajyotikumari/leetcode-/tree/master/0043-multiply-strings) |
 | [0062-unique-paths](https://github.com/Divyajyotikumari/leetcode-/tree/master/0062-unique-paths) |
