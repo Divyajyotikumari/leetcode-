@@ -162,6 +162,7 @@ solution of LeetCode
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Divyajyotikumari/leetcode-/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Divyajyotikumari/leetcode-/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0134-gas-station](https://github.com/Divyajyotikumari/leetcode-/tree/master/0134-gas-station) |
+| [0135-candy](https://github.com/Divyajyotikumari/leetcode-/tree/master/0135-candy) |
 | [0136-single-number](https://github.com/Divyajyotikumari/leetcode-/tree/master/0136-single-number) |
 | [0162-find-peak-element](https://github.com/Divyajyotikumari/leetcode-/tree/master/0162-find-peak-element) |
 | [0169-majority-element](https://github.com/Divyajyotikumari/leetcode-/tree/master/0169-majority-element) |
@@ -261,6 +262,7 @@ solution of LeetCode
 | [0055-jump-game](https://github.com/Divyajyotikumari/leetcode-/tree/master/0055-jump-game) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Divyajyotikumari/leetcode-/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0134-gas-station](https://github.com/Divyajyotikumari/leetcode-/tree/master/0134-gas-station) |
+| [0135-candy](https://github.com/Divyajyotikumari/leetcode-/tree/master/0135-candy) |
 | [0334-increasing-triplet-subsequence](https://github.com/Divyajyotikumari/leetcode-/tree/master/0334-increasing-triplet-subsequence) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Divyajyotikumari/leetcode-/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0605-can-place-flowers](https://github.com/Divyajyotikumari/leetcode-/tree/master/0605-can-place-flowers) |
