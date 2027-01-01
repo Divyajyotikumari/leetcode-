@@ -31,6 +31,7 @@ solution of LeetCode
 | [0013-roman-to-integer](https://github.com/Divyajyotikumari/leetcode-/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Divyajyotikumari/leetcode-/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/Divyajyotikumari/leetcode-/tree/master/0030-substring-with-concatenation-of-all-words) |
+| [0036-valid-sudoku](https://github.com/Divyajyotikumari/leetcode-/tree/master/0036-valid-sudoku) |
 | [0073-set-matrix-zeroes](https://github.com/Divyajyotikumari/leetcode-/tree/master/0073-set-matrix-zeroes) |
 | [0076-minimum-window-substring](https://github.com/Divyajyotikumari/leetcode-/tree/master/0076-minimum-window-substring) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Divyajyotikumari/leetcode-/tree/master/0160-intersection-of-two-linked-lists) |
@@ -173,6 +174,7 @@ solution of LeetCode
 | [0015-3sum](https://github.com/Divyajyotikumari/leetcode-/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Divyajyotikumari/leetcode-/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Divyajyotikumari/leetcode-/tree/master/0027-remove-element) |
+| [0036-valid-sudoku](https://github.com/Divyajyotikumari/leetcode-/tree/master/0036-valid-sudoku) |
 | [0042-trapping-rain-water](https://github.com/Divyajyotikumari/leetcode-/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/Divyajyotikumari/leetcode-/tree/master/0045-jump-game-ii) |
 | [0054-spiral-matrix](https://github.com/Divyajyotikumari/leetcode-/tree/master/0054-spiral-matrix) |
@@ -273,6 +275,7 @@ solution of LeetCode
 ## Matrix
 |  |
 | ------- |
+| [0036-valid-sudoku](https://github.com/Divyajyotikumari/leetcode-/tree/master/0036-valid-sudoku) |
 | [0054-spiral-matrix](https://github.com/Divyajyotikumari/leetcode-/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/Divyajyotikumari/leetcode-/tree/master/0073-set-matrix-zeroes) |
 | [0994-rotting-oranges](https://github.com/Divyajyotikumari/leetcode-/tree/master/0994-rotting-oranges) |
