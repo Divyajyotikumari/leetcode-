@@ -39,6 +39,7 @@ solution of LeetCode
 | [0205-isomorphic-strings](https://github.com/Divyajyotikumari/leetcode-/tree/master/0205-isomorphic-strings) |
 | [0208-implement-trie-prefix-tree](https://github.com/Divyajyotikumari/leetcode-/tree/master/0208-implement-trie-prefix-tree) |
 | [0242-valid-anagram](https://github.com/Divyajyotikumari/leetcode-/tree/master/0242-valid-anagram) |
+| [0290-word-pattern](https://github.com/Divyajyotikumari/leetcode-/tree/master/0290-word-pattern) |
 | [0380-insert-delete-getrandom-o1](https://github.com/Divyajyotikumari/leetcode-/tree/master/0380-insert-delete-getrandom-o1) |
 | [0383-ransom-note](https://github.com/Divyajyotikumari/leetcode-/tree/master/0383-ransom-note) |
 | [0389-find-the-difference](https://github.com/Divyajyotikumari/leetcode-/tree/master/0389-find-the-difference) |
@@ -106,6 +107,7 @@ solution of LeetCode
 | [0205-isomorphic-strings](https://github.com/Divyajyotikumari/leetcode-/tree/master/0205-isomorphic-strings) |
 | [0208-implement-trie-prefix-tree](https://github.com/Divyajyotikumari/leetcode-/tree/master/0208-implement-trie-prefix-tree) |
 | [0242-valid-anagram](https://github.com/Divyajyotikumari/leetcode-/tree/master/0242-valid-anagram) |
+| [0290-word-pattern](https://github.com/Divyajyotikumari/leetcode-/tree/master/0290-word-pattern) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Divyajyotikumari/leetcode-/tree/master/0345-reverse-vowels-of-a-string) |
 | [0383-ransom-note](https://github.com/Divyajyotikumari/leetcode-/tree/master/0383-ransom-note) |
 | [0389-find-the-difference](https://github.com/Divyajyotikumari/leetcode-/tree/master/0389-find-the-difference) |
