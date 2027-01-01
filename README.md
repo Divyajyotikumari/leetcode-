@@ -38,6 +38,7 @@ solution of LeetCode
 | [0076-minimum-window-substring](https://github.com/Divyajyotikumari/leetcode-/tree/master/0076-minimum-window-substring) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Divyajyotikumari/leetcode-/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/Divyajyotikumari/leetcode-/tree/master/0169-majority-element) |
+| [0202-happy-number](https://github.com/Divyajyotikumari/leetcode-/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/Divyajyotikumari/leetcode-/tree/master/0205-isomorphic-strings) |
 | [0208-implement-trie-prefix-tree](https://github.com/Divyajyotikumari/leetcode-/tree/master/0208-implement-trie-prefix-tree) |
 | [0242-valid-anagram](https://github.com/Divyajyotikumari/leetcode-/tree/master/0242-valid-anagram) |
@@ -78,6 +79,7 @@ solution of LeetCode
 | [0160-intersection-of-two-linked-lists](https://github.com/Divyajyotikumari/leetcode-/tree/master/0160-intersection-of-two-linked-lists) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Divyajyotikumari/leetcode-/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/Divyajyotikumari/leetcode-/tree/master/0189-rotate-array) |
+| [0202-happy-number](https://github.com/Divyajyotikumari/leetcode-/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/Divyajyotikumari/leetcode-/tree/master/0283-move-zeroes) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Divyajyotikumari/leetcode-/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/Divyajyotikumari/leetcode-/tree/master/0392-is-subsequence) |
@@ -263,6 +265,7 @@ solution of LeetCode
 | [0066-plus-one](https://github.com/Divyajyotikumari/leetcode-/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/Divyajyotikumari/leetcode-/tree/master/0067-add-binary) |
 | [0189-rotate-array](https://github.com/Divyajyotikumari/leetcode-/tree/master/0189-rotate-array) |
+| [0202-happy-number](https://github.com/Divyajyotikumari/leetcode-/tree/master/0202-happy-number) |
 | [0380-insert-delete-getrandom-o1](https://github.com/Divyajyotikumari/leetcode-/tree/master/0380-insert-delete-getrandom-o1) |
 | [0445-add-two-numbers-ii](https://github.com/Divyajyotikumari/leetcode-/tree/master/0445-add-two-numbers-ii) |
 | [0976-largest-perimeter-triangle](https://github.com/Divyajyotikumari/leetcode-/tree/master/0976-largest-perimeter-triangle) |
@@ -623,4 +626,8 @@ solution of LeetCode
 |  |
 | ------- |
 | [0380-insert-delete-getrandom-o1](https://github.com/Divyajyotikumari/leetcode-/tree/master/0380-insert-delete-getrandom-o1) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/Divyajyotikumari/leetcode-/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
