@@ -177,6 +177,7 @@ solution of LeetCode
 | [0036-valid-sudoku](https://github.com/Divyajyotikumari/leetcode-/tree/master/0036-valid-sudoku) |
 | [0042-trapping-rain-water](https://github.com/Divyajyotikumari/leetcode-/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/Divyajyotikumari/leetcode-/tree/master/0045-jump-game-ii) |
+| [0048-rotate-image](https://github.com/Divyajyotikumari/leetcode-/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/Divyajyotikumari/leetcode-/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/Divyajyotikumari/leetcode-/tree/master/0055-jump-game) |
 | [0066-plus-one](https://github.com/Divyajyotikumari/leetcode-/tree/master/0066-plus-one) |
@@ -244,6 +245,7 @@ solution of LeetCode
 | [0012-integer-to-roman](https://github.com/Divyajyotikumari/leetcode-/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/Divyajyotikumari/leetcode-/tree/master/0013-roman-to-integer) |
 | [0043-multiply-strings](https://github.com/Divyajyotikumari/leetcode-/tree/master/0043-multiply-strings) |
+| [0048-rotate-image](https://github.com/Divyajyotikumari/leetcode-/tree/master/0048-rotate-image) |
 | [0062-unique-paths](https://github.com/Divyajyotikumari/leetcode-/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/Divyajyotikumari/leetcode-/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/Divyajyotikumari/leetcode-/tree/master/0067-add-binary) |
@@ -276,6 +278,7 @@ solution of LeetCode
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/Divyajyotikumari/leetcode-/tree/master/0036-valid-sudoku) |
+| [0048-rotate-image](https://github.com/Divyajyotikumari/leetcode-/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/Divyajyotikumari/leetcode-/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/Divyajyotikumari/leetcode-/tree/master/0073-set-matrix-zeroes) |
 | [0994-rotting-oranges](https://github.com/Divyajyotikumari/leetcode-/tree/master/0994-rotting-oranges) |
