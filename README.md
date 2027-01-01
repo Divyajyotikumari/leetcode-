@@ -39,6 +39,7 @@ solution of LeetCode
 | [0208-implement-trie-prefix-tree](https://github.com/Divyajyotikumari/leetcode-/tree/master/0208-implement-trie-prefix-tree) |
 | [0242-valid-anagram](https://github.com/Divyajyotikumari/leetcode-/tree/master/0242-valid-anagram) |
 | [0380-insert-delete-getrandom-o1](https://github.com/Divyajyotikumari/leetcode-/tree/master/0380-insert-delete-getrandom-o1) |
+| [0383-ransom-note](https://github.com/Divyajyotikumari/leetcode-/tree/master/0383-ransom-note) |
 | [0389-find-the-difference](https://github.com/Divyajyotikumari/leetcode-/tree/master/0389-find-the-difference) |
 | [1207-unique-number-of-occurrences](https://github.com/Divyajyotikumari/leetcode-/tree/master/1207-unique-number-of-occurrences) |
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/Divyajyotikumari/leetcode-/tree/master/1275-find-winner-on-a-tic-tac-toe-game) |
@@ -104,6 +105,7 @@ solution of LeetCode
 | [0208-implement-trie-prefix-tree](https://github.com/Divyajyotikumari/leetcode-/tree/master/0208-implement-trie-prefix-tree) |
 | [0242-valid-anagram](https://github.com/Divyajyotikumari/leetcode-/tree/master/0242-valid-anagram) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Divyajyotikumari/leetcode-/tree/master/0345-reverse-vowels-of-a-string) |
+| [0383-ransom-note](https://github.com/Divyajyotikumari/leetcode-/tree/master/0383-ransom-note) |
 | [0389-find-the-difference](https://github.com/Divyajyotikumari/leetcode-/tree/master/0389-find-the-difference) |
 | [0392-is-subsequence](https://github.com/Divyajyotikumari/leetcode-/tree/master/0392-is-subsequence) |
 | [0394-decode-string](https://github.com/Divyajyotikumari/leetcode-/tree/master/0394-decode-string) |
@@ -392,6 +394,7 @@ solution of LeetCode
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Divyajyotikumari/leetcode-/tree/master/0169-majority-element) |
+| [0383-ransom-note](https://github.com/Divyajyotikumari/leetcode-/tree/master/0383-ransom-note) |
 | [1657-determine-if-two-strings-are-close](https://github.com/Divyajyotikumari/leetcode-/tree/master/1657-determine-if-two-strings-are-close) |
 ## Queue
 |  |
