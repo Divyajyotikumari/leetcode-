@@ -9,6 +9,7 @@ solution of LeetCode
 | [0020-valid-parentheses](https://github.com/Divyajyotikumari/leetcode-/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/Divyajyotikumari/leetcode-/tree/master/0042-trapping-rain-water) |
 | [0071-simplify-path](https://github.com/Divyajyotikumari/leetcode-/tree/master/0071-simplify-path) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Divyajyotikumari/leetcode-/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/Divyajyotikumari/leetcode-/tree/master/0155-min-stack) |
 | [0394-decode-string](https://github.com/Divyajyotikumari/leetcode-/tree/master/0394-decode-string) |
 | [0445-add-two-numbers-ii](https://github.com/Divyajyotikumari/leetcode-/tree/master/0445-add-two-numbers-ii) |
@@ -213,6 +214,7 @@ solution of LeetCode
 | [0134-gas-station](https://github.com/Divyajyotikumari/leetcode-/tree/master/0134-gas-station) |
 | [0135-candy](https://github.com/Divyajyotikumari/leetcode-/tree/master/0135-candy) |
 | [0136-single-number](https://github.com/Divyajyotikumari/leetcode-/tree/master/0136-single-number) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Divyajyotikumari/leetcode-/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0162-find-peak-element](https://github.com/Divyajyotikumari/leetcode-/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Divyajyotikumari/leetcode-/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/Divyajyotikumari/leetcode-/tree/master/0169-majority-element) |
@@ -275,6 +277,7 @@ solution of LeetCode
 | [0062-unique-paths](https://github.com/Divyajyotikumari/leetcode-/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/Divyajyotikumari/leetcode-/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/Divyajyotikumari/leetcode-/tree/master/0067-add-binary) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Divyajyotikumari/leetcode-/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/Divyajyotikumari/leetcode-/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/Divyajyotikumari/leetcode-/tree/master/0202-happy-number) |
 | [0380-insert-delete-getrandom-o1](https://github.com/Divyajyotikumari/leetcode-/tree/master/0380-insert-delete-getrandom-o1) |
