@@ -8,6 +8,7 @@ solution of LeetCode
 | ------- |
 | [0020-valid-parentheses](https://github.com/Divyajyotikumari/leetcode-/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/Divyajyotikumari/leetcode-/tree/master/0042-trapping-rain-water) |
+| [0071-simplify-path](https://github.com/Divyajyotikumari/leetcode-/tree/master/0071-simplify-path) |
 | [0155-min-stack](https://github.com/Divyajyotikumari/leetcode-/tree/master/0155-min-stack) |
 | [0394-decode-string](https://github.com/Divyajyotikumari/leetcode-/tree/master/0394-decode-string) |
 | [0445-add-two-numbers-ii](https://github.com/Divyajyotikumari/leetcode-/tree/master/0445-add-two-numbers-ii) |
@@ -109,6 +110,7 @@ solution of LeetCode
 | [0058-length-of-last-word](https://github.com/Divyajyotikumari/leetcode-/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/Divyajyotikumari/leetcode-/tree/master/0067-add-binary) |
 | [0068-text-justification](https://github.com/Divyajyotikumari/leetcode-/tree/master/0068-text-justification) |
+| [0071-simplify-path](https://github.com/Divyajyotikumari/leetcode-/tree/master/0071-simplify-path) |
 | [0072-edit-distance](https://github.com/Divyajyotikumari/leetcode-/tree/master/0072-edit-distance) |
 | [0076-minimum-window-substring](https://github.com/Divyajyotikumari/leetcode-/tree/master/0076-minimum-window-substring) |
 | [0125-valid-palindrome](https://github.com/Divyajyotikumari/leetcode-/tree/master/0125-valid-palindrome) |
