@@ -146,6 +146,7 @@ solution of LeetCode
 | ------- |
 | [0015-3sum](https://github.com/Divyajyotikumari/leetcode-/tree/master/0015-3sum) |
 | [0049-group-anagrams](https://github.com/Divyajyotikumari/leetcode-/tree/master/0049-group-anagrams) |
+| [0056-merge-intervals](https://github.com/Divyajyotikumari/leetcode-/tree/master/0056-merge-intervals) |
 | [0088-merge-sorted-array](https://github.com/Divyajyotikumari/leetcode-/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/Divyajyotikumari/leetcode-/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Divyajyotikumari/leetcode-/tree/master/0215-kth-largest-element-in-an-array) |
@@ -196,6 +197,7 @@ solution of LeetCode
 | [0049-group-anagrams](https://github.com/Divyajyotikumari/leetcode-/tree/master/0049-group-anagrams) |
 | [0054-spiral-matrix](https://github.com/Divyajyotikumari/leetcode-/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/Divyajyotikumari/leetcode-/tree/master/0055-jump-game) |
+| [0056-merge-intervals](https://github.com/Divyajyotikumari/leetcode-/tree/master/0056-merge-intervals) |
 | [0066-plus-one](https://github.com/Divyajyotikumari/leetcode-/tree/master/0066-plus-one) |
 | [0068-text-justification](https://github.com/Divyajyotikumari/leetcode-/tree/master/0068-text-justification) |
 | [0073-set-matrix-zeroes](https://github.com/Divyajyotikumari/leetcode-/tree/master/0073-set-matrix-zeroes) |
@@ -330,6 +332,7 @@ solution of LeetCode
 ## Quicksort
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/Divyajyotikumari/leetcode-/tree/master/0056-merge-intervals) |
 | [0976-largest-perimeter-triangle](https://github.com/Divyajyotikumari/leetcode-/tree/master/0976-largest-perimeter-triangle) |
 ## Polygons
 |  |
